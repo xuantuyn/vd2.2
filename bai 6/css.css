@@ -1,0 +1,30 @@
+.dautrang{
+    height: auto;
+    background-color: rgb(43, 200, 0);
+}
+.dautrang img{
+   max-width: 100%;
+   height: auto; 
+}
+.menu{
+    height: 60px;
+    
+}
+.trai{
+    height: 600px;
+    background-color: rgb(27, 154, 177);
+}
+.phai{
+    height: 600px;
+    background-color: rgb(143, 156, 30);
+}
+.hang1{
+    display: flex;
+    justify-content: space-between;
+}
+footer{
+    height: 200px;
+    background-color: rgb(140, 42, 165);
+clear: both;
+
+}
